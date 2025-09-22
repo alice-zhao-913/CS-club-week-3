@@ -6,8 +6,8 @@ git branch -M main
 git remote add origin https://github.com/alice-zhao-913/CS-club-week-3.git
 git push -u origin main
 python3 <file.py>
-
 num1 = int(input("Enter in an integer: "))
 num2 = int(input("Enter in another integer: "))
 sum = num1 + num2
 print(f"The sum of {num1} and {num2} is {sum}.")
+print("done.")
